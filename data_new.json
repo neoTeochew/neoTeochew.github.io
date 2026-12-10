@@ -1104,6 +1104,10 @@
             {
               "lang": "English",
               "text": "mouth."
+            },
+            {
+              "lang": "français",
+              "text": "la bouche."
             }
           ],
           "examples": []
@@ -3615,7 +3619,7 @@
         {
           "hanzi": [
             "鱼",
-            "魚。"
+            "魚"
           ],
           "categories": [
             "动物"
@@ -3791,41 +3795,6 @@
             {
               "lang": "普通话",
               "text": "木。"
-            }
-          ],
-          "examples": []
-        }
-      ],
-      "phrases": [],
-      "examples": [],
-      "tips": ""
-    },
-    {
-      "word": "tsúi",
-      "pronunciations": "",
-      "accents": [],
-      "shengmu": "ts",
-      "yunmu": "ui",
-      "tone": "2",
-      "hanzi": [],
-      "categories": [],
-      "definitions": [
-        {
-          "hanzi": [
-            "水"
-          ],
-          "categories": [
-            "五行"
-          ],
-          "speech": [
-            "名词"
-          ],
-          "tyangi": "",
-          "dingyi": "",
-          "translations": [
-            {
-              "lang": "普通话",
-              "text": "水。"
             }
           ],
           "examples": []
@@ -5249,11 +5218,11 @@
             },
             {
               "lang": "English",
-              "text": "person, peole."
+              "text": "person, people."
             },
             {
               "lang": "français",
-              "text": "la personne, le monde."
+              "text": "la personne, le monde, les gens."
             }
           ],
           "examples": []
@@ -5546,7 +5515,9 @@
             "褲",
             "絝"
           ],
-          "categories": [],
+          "categories": [
+            "服装"
+          ],
           "speech": [
             "名词"
           ],
@@ -5588,7 +5559,9 @@
             "裤橛",
             "褲橛"
           ],
-          "categories": [],
+          "categories": [
+            "服装"
+          ],
           "speech": [
             "名词"
           ],
@@ -7634,6 +7607,10 @@
             {
               "lang": "English",
               "text": "neck."
+            },
+            {
+              "lang": "français",
+              "text": "le cou."
             }
           ],
           "examples": []
@@ -8277,6 +8254,10 @@
             {
               "lang": "English",
               "text": "ear."
+            },
+            {
+              "lang": "français",
+              "text": "l'oreille."
             }
           ],
           "examples": []
@@ -8316,6 +8297,10 @@
             {
               "lang": "English",
               "text": "nose."
+            },
+            {
+              "lang": "français",
+              "text": "le nez."
             }
           ],
           "examples": []
@@ -9019,7 +9004,11 @@
             },
             {
               "lang": "English",
-              "text": "foot."
+              "text": "foot, leg."
+            },
+            {
+              "lang": "français",
+              "text": "le pied, la jambe."
             }
           ],
           "examples": []
@@ -9655,7 +9644,11 @@
             },
             {
               "lang": "English",
-              "text": "chest."
+              "text": "breast."
+            },
+            {
+              "lang": "français",
+              "text": "le sein."
             }
           ],
           "examples": []
@@ -9786,7 +9779,9 @@
             "袜",
             "襪"
           ],
-          "categories": [],
+          "categories": [
+            "服装"
+          ],
           "speech": [
             "名词"
           ],
@@ -9803,7 +9798,7 @@
       ],
       "phrases": [],
       "examples": [],
-      "tips": ""
+      "tips": "guêh应该是讹音吧，本音buêh，因为没有同音字，所以直接按本音拼写，不会造成误会。"
     },
     {
       "word": "kûn",
@@ -14117,6 +14112,10 @@
             {
               "lang": "English",
               "text": "face."
+            },
+            {
+              "lang": "français",
+              "text": "le visage."
             }
           ],
           "examples": []
@@ -14920,6 +14919,25 @@
             }
           ],
           "examples": []
+        },
+        {
+          "hanzi": [
+            "阵",
+            "陣"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "事后。"
+            }
+          ],
+          "examples": []
         }
       ],
       "phrases": [],
@@ -15444,6 +15462,10 @@
             {
               "lang": "English",
               "text": "skin."
+            },
+            {
+              "lang": "français",
+              "text": "la peau."
             }
           ],
           "examples": []
@@ -15806,6 +15828,10 @@
             {
               "lang": "English",
               "text": "room."
+            },
+            {
+              "lang": "français",
+              "text": "la piéce, la chambre."
             }
           ],
           "examples": []
@@ -15828,6 +15854,10 @@
             {
               "lang": "English",
               "text": "shoulder."
+            },
+            {
+              "lang": "français",
+              "text": "l'épaule."
             }
           ],
           "examples": []
@@ -17932,7 +17962,7 @@
             },
             {
               "lang": "français",
-              "text": "football."
+              "text": "le foot."
             }
           ],
           "examples": []
@@ -19337,6 +19367,14 @@
             {
               "lang": "普通话",
               "text": "痣。"
+            },
+            {
+              "lang": "English",
+              "text": "mole."
+            },
+            {
+              "lang": "français",
+              "text": "le grain de beauté."
             }
           ],
           "examples": []
@@ -19874,12 +19912,22 @@
             {
               "lang": "普通话",
               "text": "后背。"
+            },
+            {
+              "lang": "English",
+              "text": "back."
+            },
+            {
+              "lang": "français",
+              "text": "la dos."
             }
           ],
           "examples": []
         }
       ],
-      "phrases": [],
+      "phrases": [
+        "ka-tsiah-pang"
+      ],
       "examples": [],
       "tips": ""
     },
@@ -20071,7 +20119,7 @@
       "accents": [],
       "shengmu": "ch",
       "yunmu": "ut",
-      "tone": "5",
+      "tone": "4",
       "hanzi": [],
       "categories": [],
       "definitions": [
@@ -22660,6 +22708,14 @@
             {
               "lang": "普通话",
               "text": "头发。"
+            },
+            {
+              "lang": "English",
+              "text": "hair."
+            },
+            {
+              "lang": "français",
+              "text": "les cheveux."
             }
           ],
           "examples": []
@@ -22757,6 +22813,14 @@
             {
               "lang": "普通话",
               "text": "肩膀。"
+            },
+            {
+              "lang": "English",
+              "text": "shoulder."
+            },
+            {
+              "lang": "français",
+              "text": "l'épaule."
             }
           ],
           "examples": []
@@ -22791,6 +22855,14 @@
             {
               "lang": "普通话",
               "text": "胸脯。"
+            },
+            {
+              "lang": "English",
+              "text": "chest."
+            },
+            {
+              "lang": "français",
+              "text": "la poitrine."
             }
           ],
           "examples": []
@@ -22947,7 +23019,8 @@
         {
           "hanzi": [
             "尻仓",
-            "尻倉"
+            "尻倉",
+            "尻川"
           ],
           "categories": [
             "器官"
@@ -22960,7 +23033,15 @@
           "translations": [
             {
               "lang": "普通话",
-              "text": "屁股。"
+              "text": "臀部，屁股。"
+            },
+            {
+              "lang": "English",
+              "text": "buttock, ass."
+            },
+            {
+              "lang": "français",
+              "text": "la fesse."
             }
           ],
           "examples": []
@@ -26640,6 +26721,14 @@
             {
               "lang": "普通话",
               "text": "岛屿。"
+            },
+            {
+              "lang": "English",
+              "text": "island."
+            },
+            {
+              "lang": "français",
+              "text": "l'île."
             }
           ],
           "examples": []
@@ -26648,7 +26737,9 @@
           "hanzi": [
             "斗"
           ],
-          "categories": [],
+          "categories": [
+            "器官"
+          ],
           "speech": [
             "名词"
           ],
@@ -26657,7 +26748,15 @@
           "translations": [
             {
               "lang": "普通话",
-              "text": "臀部。"
+              "text": "臀部，屁股。"
+            },
+            {
+              "lang": "English",
+              "text": "buttock, ass."
+            },
+            {
+              "lang": "français",
+              "text": "la fesse."
             }
           ],
           "examples": []
@@ -27049,6 +27148,14 @@
             {
               "lang": "普通话",
               "text": "肚脐眼。"
+            },
+            {
+              "lang": "English",
+              "text": "navel."
+            },
+            {
+              "lang": "français",
+              "text": "le nombril."
             }
           ],
           "examples": []
@@ -29006,42 +29113,6 @@
       "tips": ""
     },
     {
-      "word": "siam-lô-bí",
-      "pronunciations": "",
-      "accents": [],
-      "shengmu": "s",
-      "yunmu": "iam",
-      "tone": "1",
-      "hanzi": [],
-      "categories": [],
-      "definitions": [
-        {
-          "hanzi": [
-            "暹罗米"
-          ],
-          "categories": [
-            "植物",
-            "食物"
-          ],
-          "speech": [
-            "名词"
-          ],
-          "tyangi": "",
-          "dingyi": "",
-          "translations": [
-            {
-              "lang": "普通话",
-              "text": "玉米。"
-            }
-          ],
-          "examples": []
-        }
-      ],
-      "phrases": [],
-      "examples": [],
-      "tips": ""
-    },
-    {
       "word": "yù-bí-zîn",
       "pronunciations": "",
       "accents": [],
@@ -29289,6 +29360,38 @@
             {
               "lang": "普通话",
               "text": "幸运。"
+            },
+            {
+              "lang": "English",
+              "text": "lucky, fortunate."
+            }
+          ],
+          "examples": []
+        },
+        {
+          "hanzi": [
+            "胸"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "胸脯。"
+            },
+            {
+              "lang": "English",
+              "text": "chest."
+            },
+            {
+              "lang": "français",
+              "text": "la poitrine."
             }
           ],
           "examples": []
@@ -31976,6 +32079,24 @@
             {
               "lang": "普通话",
               "text": "淹水。"
+            }
+          ],
+          "examples": []
+        },
+        {
+          "hanzi": [
+            "音"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "发音。"
             }
           ],
           "examples": []
@@ -35001,7 +35122,10 @@
           "examples": []
         }
       ],
-      "phrases": [],
+      "phrases": [
+        "ak-tsuí",
+        "ak-puî"
+      ],
       "examples": [],
       "tips": ""
     },
@@ -45090,7 +45214,7 @@
       "accents": [],
       "shengmu": "ph",
       "yunmu": "ian",
-      "tone": "2",
+      "tone": "1",
       "hanzi": [],
       "categories": [],
       "definitions": [
@@ -46520,6 +46644,14 @@
             {
               "lang": "普通话",
               "text": "眼睫毛。"
+            },
+            {
+              "lang": "English",
+              "text": "eyelash."
+            },
+            {
+              "lang": "français",
+              "text": "le cil."
             }
           ],
           "examples": []
@@ -47954,6 +48086,14 @@
             {
               "lang": "普通话",
               "text": "眉毛。"
+            },
+            {
+              "lang": "English",
+              "text": "eyebrow."
+            },
+            {
+              "lang": "français",
+              "text": "le sourcil."
             }
           ],
           "examples": []
@@ -48020,6 +48160,14 @@
             {
               "lang": "普通话",
               "text": "眉毛。"
+            },
+            {
+              "lang": "English",
+              "text": "eyebrow."
+            },
+            {
+              "lang": "français",
+              "text": "le sourcil."
             }
           ],
           "examples": []
@@ -50790,7 +50938,25 @@
           "translations": [
             {
               "lang": "普通话",
-              "text": "到。"
+              "text": "受到。"
+            }
+          ],
+          "examples": []
+        },
+        {
+          "hanzi": [
+            "着"
+          ],
+          "categories": [],
+          "speech": [
+            "副词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "更。"
             }
           ],
           "examples": []
@@ -52105,6 +52271,14 @@
             {
               "lang": "普通话",
               "text": "肚子。"
+            },
+            {
+              "lang": "English",
+              "text": "abdomen."
+            },
+            {
+              "lang": "français",
+              "text": "le ventre."
             }
           ],
           "examples": []
@@ -52923,6 +53097,14 @@
             {
               "lang": "普通话",
               "text": "嘴唇。"
+            },
+            {
+              "lang": "English",
+              "text": "lip."
+            },
+            {
+              "lang": "français",
+              "text": "la lèvre."
             }
           ],
           "examples": []
@@ -54020,6 +54202,10 @@
             {
               "lang": "普通话",
               "text": "耳机。"
+            },
+            {
+              "lang": "français",
+              "text": "l'écouteur."
             }
           ],
           "examples": []
@@ -54854,6 +55040,14 @@
             {
               "lang": "普通话",
               "text": "头。"
+            },
+            {
+              "lang": "English",
+              "text": "head."
+            },
+            {
+              "lang": "français",
+              "text": "la tête."
             }
           ],
           "examples": []
@@ -55941,39 +56135,6 @@
             {
               "lang": "普通话",
               "text": "磕头。"
-            }
-          ],
-          "examples": []
-        }
-      ],
-      "phrases": [],
-      "examples": [],
-      "tips": ""
-    },
-    {
-      "word": "khâp-tiêh",
-      "pronunciations": "",
-      "accents": [],
-      "shengmu": "kh",
-      "yunmu": "ap",
-      "tone": "8",
-      "hanzi": [],
-      "categories": [],
-      "definitions": [
-        {
-          "hanzi": [
-            "磕着"
-          ],
-          "categories": [],
-          "speech": [
-            "动词"
-          ],
-          "tyangi": "",
-          "dingyi": "",
-          "translations": [
-            {
-              "lang": "普通话",
-              "text": "磕碰撞到。"
             }
           ],
           "examples": []
@@ -59301,6 +59462,25 @@
             }
           ],
           "examples": []
+        },
+        {
+          "hanzi": [
+            "银",
+            "銀"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "元。"
+            }
+          ],
+          "examples": []
         }
       ],
       "phrases": [],
@@ -61628,7 +61808,9 @@
             "棉裘",
             "绵裘"
           ],
-          "categories": [],
+          "categories": [
+            "服装"
+          ],
           "speech": [
             "名词"
           ],
@@ -67243,6 +67425,14 @@
             {
               "lang": "普通话",
               "text": "手。"
+            },
+            {
+              "lang": "English",
+              "text": "hand."
+            },
+            {
+              "lang": "français",
+              "text": "la main."
             }
           ],
           "examples": []
@@ -72229,6 +72419,14 @@
             {
               "lang": "普通话",
               "text": "身体。"
+            },
+            {
+              "lang": "English",
+              "text": "body."
+            },
+            {
+              "lang": "français",
+              "text": "le corps."
             }
           ],
           "examples": []
@@ -76582,6 +76780,14 @@
             {
               "lang": "普通话",
               "text": "腰。"
+            },
+            {
+              "lang": "English",
+              "text": "waist."
+            },
+            {
+              "lang": "français",
+              "text": "la taille."
             }
           ],
           "examples": []
@@ -79193,7 +79399,9 @@
           "hanzi": [
             "*"
           ],
-          "categories": [],
+          "categories": [
+            "服装"
+          ],
           "speech": [
             "名词"
           ],
@@ -81645,7 +81853,7 @@
           "dingyi": "",
           "translations": [
             {
-              "lang": "拼图不",
+              "lang": "普通话",
               "text": "公安局。"
             }
           ],
@@ -85622,12 +85830,22 @@
             {
               "lang": "普通话",
               "text": "膝盖。"
+            },
+            {
+              "lang": "English",
+              "text": "knee."
+            },
+            {
+              "lang": "français",
+              "text": "le genou."
             }
           ],
           "examples": []
         }
       ],
-      "phrases": [],
+      "phrases": [
+        "kha-thâu-u"
+      ],
       "examples": [],
       "tips": ""
     },
@@ -85643,9 +85861,10 @@
       "definitions": [
         {
           "hanzi": [
-            "脚头趶",
-            "骹头趶",
-            "骹頭趶"
+            "脚头趺",
+            "腳頭趺",
+            "骹头趺",
+            "骹頭趺"
           ],
           "categories": [],
           "speech": [
@@ -85657,12 +85876,22 @@
             {
               "lang": "普通话",
               "text": "膝盖。"
+            },
+            {
+              "lang": "English",
+              "text": "knee."
+            },
+            {
+              "lang": "français",
+              "text": "le genou."
             }
           ],
           "examples": []
         }
       ],
-      "phrases": [],
+      "phrases": [
+        "kha-thâu"
+      ],
       "examples": [],
       "tips": ""
     },
@@ -87262,7 +87491,7 @@
       "pronunciations": "tâp'-liū",
       "accents": [
         {
-          "pengim": "wa",
+          "pengim": "ua",
           "dialect": "汉语拼音"
         }
       ],
@@ -87690,7 +87919,9 @@
           "hanzi": [
             "衫"
           ],
-          "categories": [],
+          "categories": [
+            "服装"
+          ],
           "speech": [
             "名词"
           ],
@@ -90724,7 +90955,12 @@
     {
       "word": "cháu-mée",
       "pronunciations": "",
-      "accents": [],
+      "accents": [
+        {
+          "pengim": "cháu-meh",
+          "dialect": ""
+        }
+      ],
       "shengmu": "ch",
       "yunmu": "au",
       "tone": "2",
@@ -94013,6 +94249,14 @@
             {
               "lang": "普通话",
               "text": "下巴。"
+            },
+            {
+              "lang": "English",
+              "text": "chin, jaw."
+            },
+            {
+              "lang": "français",
+              "text": "le menton, la mâchoire."
             }
           ],
           "examples": []
@@ -94385,41 +94629,6 @@
             {
               "lang": "普通话",
               "text": "修理。"
-            }
-          ],
-          "examples": []
-        }
-      ],
-      "phrases": [],
-      "examples": [],
-      "tips": ""
-    },
-    {
-      "word": "巴黎",
-      "pronunciations": "Pa-lî",
-      "accents": [],
-      "shengmu": "p",
-      "yunmu": "a",
-      "tone": "1",
-      "hanzi": [],
-      "categories": [],
-      "definitions": [
-        {
-          "hanzi": [
-            "巴黎"
-          ],
-          "categories": [
-            "行政市"
-          ],
-          "speech": [
-            "专名"
-          ],
-          "tyangi": "",
-          "dingyi": "",
-          "translations": [
-            {
-              "lang": "普通话",
-              "text": "巴黎。"
             }
           ],
           "examples": []
@@ -97574,6 +97783,2232 @@
             {
               "lang": "普通话",
               "text": "毛毯。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "Paris",
+      "pronunciations": "Pa-lî",
+      "accents": [],
+      "shengmu": "p",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "巴黎"
+          ],
+          "categories": [
+            "行政市"
+          ],
+          "speech": [
+            "专名"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "巴黎。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kha-tn̂g-tóu",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "脚肠肚",
+            "腳腸肚",
+            "骹肠肚",
+            "骹腸肚"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "腿肚子。"
+            },
+            {
+              "lang": "English",
+              "text": "calf."
+            },
+            {
+              "lang": "français",
+              "text": "le mollet."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "ǎu-kha-nňg",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "0",
+      "yunmu": "au",
+      "tone": "6",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "后脚卵",
+            "後腳卵",
+            "后骹卵",
+            "後骹卵"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "脚后跟。"
+            },
+            {
+              "lang": "English",
+              "text": "heel."
+            },
+            {
+              "lang": "français",
+              "text": "le talon."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kha-mâk",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "脚目",
+            "腳目",
+            "骹目"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "脚踝。"
+            },
+            {
+              "lang": "English",
+              "text": "ankle."
+            },
+            {
+              "lang": "français",
+              "text": "la cheville."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "thâu-khak",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "th",
+      "yunmu": "au",
+      "tone": "5",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "头壳",
+            "頭殼"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "头。"
+            },
+            {
+              "lang": "English",
+              "text": "head."
+            },
+            {
+              "lang": "français",
+              "text": "la tête."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "khì-kwa",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "i",
+      "tone": "3",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "器官"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "器官。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "nǐ-thâu",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "n",
+      "yunmu": "i",
+      "tone": "6",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "奶头",
+            "奶頭"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "乳头。"
+            },
+            {
+              "lang": "English",
+              "text": "nipple."
+            },
+            {
+              "lang": "français",
+              "text": "le mamelon."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kha-thuí",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "脚腿",
+            "腳腿",
+            "骹腿"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "大腿。"
+            },
+            {
+              "lang": "English",
+              "text": "thigh."
+            },
+            {
+              "lang": "français",
+              "text": "la cuisse."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "ka-tsiah-pang",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "k",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "尻脊枋"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "后背。"
+            },
+            {
+              "lang": "English",
+              "text": "back."
+            },
+            {
+              "lang": "français",
+              "text": "la dos."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [
+        "ka-tsiah"
+      ],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kha-tói",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "脚底",
+            "骹底",
+            "腳底"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "脚底，脚丫。"
+            },
+            {
+              "lang": "English",
+              "text": "foot."
+            },
+            {
+              "lang": "français",
+              "text": "le pied."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kha-liâm",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "脚*",
+            "腳*",
+            "骹*"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "胫骨。"
+            },
+            {
+              "lang": "English",
+              "text": "shin."
+            },
+            {
+              "lang": "français",
+              "text": "le tibia."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kha-liâm-kut",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "脚*骨",
+            "腳*骨",
+            "骹*骨"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "胫骨。"
+            },
+            {
+              "lang": "English",
+              "text": "shin."
+            },
+            {
+              "lang": "français",
+              "text": "le tibia."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kha-tâng-kut",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "a",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "脚*骨",
+            "腳*骨",
+            "骹*骨"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "胫骨。"
+            },
+            {
+              "lang": "English",
+              "text": "shin."
+            },
+            {
+              "lang": "français",
+              "text": "le tibia."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "hiâh-thâu",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "h",
+      "yunmu": "iah",
+      "tone": "8",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "额头",
+            "額頭"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "额头。"
+            },
+            {
+              "lang": "English",
+              "text": "forehead."
+            },
+            {
+              "lang": "français",
+              "text": "le front."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "cháu-ngán",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "ch",
+      "yunmu": "au",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "草眼"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "太阳穴。"
+            },
+            {
+              "lang": "English",
+              "text": "temple."
+            },
+            {
+              "lang": "français",
+              "text": "la tempe."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "koh-láng-ě",
+      "pronunciations": "",
+      "accents": [
+        {
+          "pengim": "koih-láng-ě",
+          "dialect": ""
+        }
+      ],
+      "shengmu": "k",
+      "yunmu": "oh",
+      "tone": "4",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "胳囊下"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "腋下，胳肢窝。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "phyī-khang",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "ph",
+      "yunmu": "yi",
+      "tone": "7",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "鼻空"
+          ],
+          "categories": [
+            "器官"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "鼻孔。"
+            },
+            {
+              "lang": "English",
+              "text": "nostril."
+            },
+            {
+              "lang": "français",
+              "text": "la narine."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "siang-mó",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "s",
+      "yunmu": "iang",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "相孬"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "绝交。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "tih-hueh",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "t",
+      "yunmu": "ih",
+      "tone": "4",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "滴血"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "好朋友。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "thòu-sái",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "th",
+      "yunmu": "ou",
+      "tone": "3",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "吐屎"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "胡说八道。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "chee-khî",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "ch",
+      "yunmu": "ee",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "星期"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "周，星期。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "chee-khî-lâk'-zît",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "ch",
+      "yunmu": "ee",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "星期六日"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "周末。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "sǔn-piǎn",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "s",
+      "yunmu": "un",
+      "tone": "6",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "顺便"
+          ],
+          "categories": [],
+          "speech": [
+            "副词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "顺便。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "thóy-tiêh",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "th",
+      "yunmu": "oy",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "睇着"
+          ],
+          "categories": [],
+          "speech": [
+            "副词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "认为。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "khâp--tiêh",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "ap",
+      "tone": "8",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "磕着"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "磕碰撞到。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "tǒ--kòr",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "t",
+      "yunmu": "o",
+      "tone": "6",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "在块",
+            "在塊"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "存在。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "--tǒ--kòr",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "t",
+      "yunmu": "o",
+      "tone": "6",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "在块",
+            "在塊"
+          ],
+          "categories": [],
+          "speech": [
+            "副词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "正在。"
+            },
+            {
+              "lang": "français",
+              "text": "y vivre."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "uâh--tǒ--kòr",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "t",
+      "yunmu": "o",
+      "tone": "6",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "活在块",
+            "活在塊"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "活着，存活于世。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "lôh-thng-tsyî",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "l",
+      "yunmu": "oh",
+      "tone": "8",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "落汤糍",
+            "落湯糍"
+          ],
+          "categories": [
+            "食物"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "糯米糍，糍粑。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kà-châi",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "k",
+      "yunmu": "a",
+      "tone": "3",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "教材"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "教材。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "khuè-kyǎ",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "ue",
+      "tone": "3",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "课件",
+            "課件"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "课件。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "tóu--khùn",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "t",
+      "yunmu": "ou",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "肚困"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "饿。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "liū",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "l",
+      "yunmu": "iu",
+      "tone": "7",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "*"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "掐脖子。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "sin-tói-saa",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "s",
+      "yunmu": "in",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "身底衫"
+          ],
+          "categories": [
+            "服装"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "睡衣。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "suǐ-khòu",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "s",
+      "yunmu": "ui",
+      "tone": "6",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "睡裤",
+            "睡褲",
+            "睡袴"
+          ],
+          "categories": [
+            "服装"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "秋裤。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "tsuí",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "ts",
+      "yunmu": "ui",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "水"
+          ],
+          "categories": [
+            "五行"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "水。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "lí-siáng",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "l",
+      "yunmu": "i",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "理想"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "理想。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kám-kat",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "k",
+      "yunmu": "am",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "感觉",
+            "感覺"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "感觉。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kám-tǒng",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "k",
+      "yunmu": "am",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "感动",
+            "感動"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "感动。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kám-mǎu",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "k",
+      "yunmu": "am",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "感冒"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "感冒。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "gúr-im",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "g",
+      "yunmu": "ur",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "语音",
+            "語音"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "语音。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "thâu-ke",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "th",
+      "yunmu": "au",
+      "tone": "5",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "头家",
+            "頭家"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "老板。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "mn̂g-khí",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "m",
+      "yunmu": "ng",
+      "tone": "5",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "眠起"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "早上，上午。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "zît--tàu",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "z",
+      "yunmu": "it",
+      "tone": "8",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "日昼"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "中午。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "màa-zît",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "m",
+      "yunmu": "aa",
+      "tone": "3",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "明日"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "明天。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "màa-khí",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "m",
+      "yunmu": "aa",
+      "tone": "3",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "明起"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "明天。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "âu ta",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "0",
+      "yunmu": "au",
+      "tone": "5",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "喉灱"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "口渴。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "âu--ta",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "0",
+      "yunmu": "au",
+      "tone": "5",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "喉灱"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "口渴。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "mâk siap",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "m",
+      "yunmu": "ak",
+      "tone": "8",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "目涩",
+            "目澀"
+          ],
+          "categories": [],
+          "speech": [
+            "形容词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "困倦。"
+            },
+            {
+              "lang": "English",
+              "text": "sleepy."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": "作为修饰性词组，谓语部分要后变调。可转为主谓结构，主语按规则读本调，谓语在句末也读本调。"
+    },
+    {
+      "word": "tóu khùn",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "t",
+      "yunmu": "ou",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "肚困"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "饿。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "siâm-lô-bí",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "s",
+      "yunmu": "iam",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "暹罗米"
+          ],
+          "categories": [
+            "植物",
+            "食物"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "玉米。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "siâm-lô",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "s",
+      "yunmu": "iam",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "暹罗"
+          ],
+          "categories": [
+            "地区"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "古泰国，暹罗。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "sâuh",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "s",
+      "yunmu": "auh",
+      "tone": "8",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "*"
+          ],
+          "categories": [],
+          "speech": [
+            "形容词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "口感清脆。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "tsûn-sòi",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "ts",
+      "yunmu": "un",
+      "tone": "5",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "阵细",
+            "陣細"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "小时候。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "khîm-tsuâ",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "kh",
+      "yunmu": "im",
+      "tone": "5",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "禽蛇"
+          ],
+          "categories": [
+            "动物"
+          ],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "蟒蛇。"
+            },
+            {
+              "lang": "English",
+              "text": "python."
+            },
+            {
+              "lang": "français",
+              "text": "le serpent boa."
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": "平时听不到，各古籍也查不到，数据来自维基词典。"
+    },
+    {
+      "word": "ti-tu-mǎng",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "t",
+      "yunmu": "i",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "蜘蛛网",
+            "蜘蛛網"
+          ],
+          "categories": [],
+          "speech": [
+            "名词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "蜘蛛网。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "chap",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "ch",
+      "yunmu": "ap",
+      "tone": "4",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "*"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "交往。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "kau-chap",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "k",
+      "yunmu": "au",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "交*"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "交往。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "pun-chiú",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "p",
+      "yunmu": "un",
+      "tone": "1",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "分手"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "分手。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "tóu--thyà",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "t",
+      "yunmu": "ou",
+      "tone": "2",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "肚痛"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "肚子疼。"
+            }
+          ],
+          "examples": []
+        }
+      ],
+      "phrases": [],
+      "examples": [],
+      "tips": ""
+    },
+    {
+      "word": "lǎn tǔ",
+      "pronunciations": "",
+      "accents": [],
+      "shengmu": "l",
+      "yunmu": "an",
+      "tone": "6",
+      "hanzi": [],
+      "categories": [],
+      "definitions": [
+        {
+          "hanzi": [
+            "膦*"
+          ],
+          "categories": [],
+          "speech": [
+            "动词"
+          ],
+          "tyangi": "",
+          "dingyi": "",
+          "translations": [
+            {
+              "lang": "普通话",
+              "text": "发脾气。"
             }
           ],
           "examples": []
